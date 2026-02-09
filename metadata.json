@@ -1,0 +1,8 @@
+
+{
+  "name": "Dynamo Locator",
+  "description": "A premium dealership routing engine and AI fireplace concierge with a modern dashboard aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
